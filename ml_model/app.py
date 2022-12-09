@@ -16,6 +16,8 @@ from model import KeyPointClassifier
 from model import PointHistoryClassifier
 
 
+import utils.transport
+import utils.session
 def get_args():
     parser = argparse.ArgumentParser()
 
